@@ -1,0 +1,116 @@
+.hero {
+	position: relative;
+
+	&__intro--desktop {
+		display: none;
+	}
+
+	&__mockups {
+		position: absolute;
+		top: -8.1vh;
+		left: 50%;
+		transform: translateX(-50%);
+		width: 91%;
+	}
+}
+
+@media (width >= 64rem) {
+	.hero {
+		position: absolute;
+		top: -18.5%;
+		right: -610px;
+
+		&__intro--mobile {
+			display: none;
+		}
+
+		&__intro--desktop {
+			display: block;
+			width: 1200px;
+		}
+
+		&__mockups {
+			width: 700px;
+			top: 10.9vh;
+			left: 43%;
+		}
+	}
+}
+
+@media (width >= 65.625rem) {
+	.hero {
+		right: -595px;
+	}
+}
+
+@media (width >= 68.75rem) {
+	.hero {
+		right: -570px;
+	}
+}
+
+@media (width >= 71.875rem) {
+	.hero {
+		right: -545px;
+	}
+}
+
+@media (width >= 75rem) {
+	.hero {
+		right: -520px;
+	}
+}
+
+@media (width >= 78.125rem) {
+	.hero {
+		right: -495px;
+	}
+}
+
+@media (width >= 80rem) {
+	.hero {
+		right: -37.5%;
+	}
+}
+
+@media (width >= 84.375rem) {
+	.hero {
+		right: -32.7%;
+	}
+}
+
+@media (width >= 87.5rem) {
+	.hero {
+		right: -29.7%;
+	}
+}
+
+@media (width >= 90rem) {
+	.hero {
+		right: -28.2%;
+	}
+}
+
+@media (width >= 96rem) {
+	.hero {
+		right: -23%;
+	}
+}
+
+@media (width >= 100rem) {
+	.hero {
+		right: -20%;
+	}
+}
+
+@media (width >= 103.125rem) {
+	.hero {
+		right: -18%;
+	}
+}
+
+@media (width >= 112.5rem) {
+	.hero {
+		right: -8.5%;
+	}
+}

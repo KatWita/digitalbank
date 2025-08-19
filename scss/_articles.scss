@@ -1,0 +1,85 @@
+.articles__title {
+	margin-bottom: 2.5rem;
+}
+
+.article {
+	text-align: left;
+
+	a {
+		text-decoration: none;
+	}
+
+	&__img {
+		width: 100%;
+		height: 200px;
+		border-radius: 4px 4px 0 0;
+		object-fit: cover;
+	}
+
+	&__content {
+		padding: 1.2rem 1.4rem 2.5rem;
+	}
+
+	&__user {
+		font-size: 0.58rem;
+	}
+
+	&__title {
+		margin: 1rem 0 0.5rem;
+		font-size: 0.9rem;
+
+		&--restaurant {
+			padding-right: 4rem;
+		}
+
+		&--plane {
+			padding-right: 3rem;
+		}
+	}
+
+	&__text {
+		font-size: 0.8rem;
+	}
+}
+
+@media (width >= 64rem) {
+	.articles {
+		padding-bottom: 5rem;
+
+		&__container {
+			display: flex;
+			gap: 1rem;
+		}
+
+		&__title {
+			margin-bottom: 3rem;
+		}
+	}
+
+	.article a {
+		transition: color 0.3s;
+
+		&:hover {
+			color: $green-500;
+		}
+	}
+
+	.article__content {
+		padding: 1.2rem 1rem;
+	}
+
+	.article__title--restaurant,
+	.article__title--plane {
+		padding-right: 0;
+	}
+}
+
+@media (width >= 80rem) {
+	.articles__container {
+		gap: 1.8rem;
+	}
+
+	.article__title--currency {
+		max-width: 200px;
+	}
+}

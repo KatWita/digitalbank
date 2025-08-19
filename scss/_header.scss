@@ -1,0 +1,32 @@
+.header {
+	position: relative;
+	top: -1.5rem;
+	text-align: center;
+
+	&__title {
+		font-size: 2.1rem;
+	}
+
+	&__text {
+		margin: 1.4rem 0;
+		font-size: 0.8rem;
+	}
+}
+
+@media (width >= 64rem) {
+	.header {
+		text-align: left;
+		padding-top: 15.5rem;
+
+		&__title {
+			max-width: 420px;
+			font-size: 3.1rem;
+		}
+
+		&__text {
+			max-width: 450px;
+			font-size: 1rem;
+			line-height: 150%;
+		}
+	}
+}
